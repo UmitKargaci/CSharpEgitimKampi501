@@ -29,6 +29,8 @@ Delete
 Update
 DataGridView to display product list
 Summary section for analytics
+
+
 🏗️ Project Structure
 CSharpEgitimKampi501/
 │
